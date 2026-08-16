@@ -1,0 +1,414 @@
+[
+  {
+    "slug": "c-lang",
+    "track": "PROGRAMMING",
+    "nameEn": "C Programming Language Basics",
+    "nameAr": "أساسيات لغة البرمجة C",
+    "costAed": 1200,
+    "audienceEn": "Students preparing for the 42 piscine",
+    "audienceAr": "الطلاب المستعدون لـ 42 piscine",
+    "levelEn": "Beginner",
+    "levelAr": "مبتدئ",
+    "durationEn": "18 hours over 9 days",
+    "durationAr": "18 ساعة على مدى 9 أيام",
+    "formatEn": "Hands-on + project-based",
+    "formatAr": "عملي وقائم على المشاريع",
+    "listTitleEn": "Expected Outcomes",
+    "listTitleAr": "المخرجات المتوقعة",
+    "items": [
+      {
+        "en": "Understand programming fundamentals",
+        "ar": "فهم أساسيات البرمجة"
+      },
+      {
+        "en": "Write and run C programs",
+        "ar": "كتابة وتشغيل برامج بلغة C"
+      },
+      {
+        "en": "Use variables, conditions, loops, and functions",
+        "ar": "استخدام المتغيرات والشروط والحلقات والدوال"
+      },
+      {
+        "en": "Work with arrays, strings, pointers, and structures",
+        "ar": "العمل مع المصفوفات والسلاسل النصية والمؤشرات والبنى"
+      },
+      {
+        "en": "Build a simple C project independently",
+        "ar": "بناء مشروع C بسيط بشكل مستقل"
+      }
+    ],
+    "sortOrder": 0
+  },
+  {
+    "slug": "shell",
+    "track": "CYBER",
+    "nameEn": "Shell & Command Line Basics",
+    "nameAr": "أساسيات الشل وسطر الأوامر",
+    "costAed": 1200,
+    "audienceEn": "Ages 14–18",
+    "audienceAr": "الأعمار 14–18",
+    "levelEn": "Beginner",
+    "levelAr": "مبتدئ",
+    "durationEn": "10 hours",
+    "durationAr": "10 ساعات",
+    "formatEn": "Hands-on + practice-based",
+    "formatAr": "عملي وقائم على التطبيق",
+    "listTitleEn": "Expected Outcomes",
+    "listTitleAr": "المخرجات المتوقعة",
+    "items": [
+      {
+        "en": "Navigate Linux using the terminal",
+        "ar": "التنقل في لينكس عبر الطرفية"
+      },
+      {
+        "en": "Manage files and directories",
+        "ar": "إدارة الملفات والمجلدات"
+      },
+      {
+        "en": "Understand permissions",
+        "ar": "فهم الصلاحيات"
+      },
+      {
+        "en": "Use basic command-line tools",
+        "ar": "استخدام أدوات سطر الأوامر الأساسية"
+      }
+    ],
+    "sortOrder": 1
+  },
+  {
+    "slug": "kali",
+    "track": "CYBER",
+    "nameEn": "Kali Linux for Absolute Beginners",
+    "nameAr": "Kali Linux للمبتدئين تماماً",
+    "costAed": 1200,
+    "audienceEn": null,
+    "audienceAr": null,
+    "levelEn": null,
+    "levelAr": null,
+    "durationEn": null,
+    "durationAr": null,
+    "formatEn": null,
+    "formatAr": null,
+    "listTitleEn": "Course Includes",
+    "listTitleAr": "يتضمن الدورة",
+    "items": [
+      {
+        "en": "What is Kali Linux and why it's used",
+        "ar": "ما هو Kali Linux ولماذا يُستخدم"
+      },
+      {
+        "en": "Installing and setting up Kali (VM or dual boot)",
+        "ar": "تثبيت وإعداد Kali (عبر جهاز افتراضي أو إقلاع مزدوج)"
+      },
+      {
+        "en": "Understanding the Kali interface and tools",
+        "ar": "التعرف على واجهة Kali وأدواته"
+      },
+      {
+        "en": "Basic Linux commands for security work",
+        "ar": "أوامر لينكس الأساسية للعمل الأمني"
+      },
+      {
+        "en": "Introduction to networking concepts (IP, ports, protocols)",
+        "ar": "مقدمة في مفاهيم الشبكات (IP، المنافذ، البروتوكولات)"
+      },
+      {
+        "en": "Overview of common security tools (Nmap, Wireshark)",
+        "ar": "نظرة عامة على أدوات الأمن الشائعة (Nmap، Wireshark)"
+      },
+      {
+        "en": "Safe and ethical use of penetration testing tools",
+        "ar": "الاستخدام الآمن والأخلاقي لأدوات اختبار الاختراق"
+      }
+    ],
+    "sortOrder": 2
+  },
+  {
+    "slug": "html-css",
+    "track": "PROGRAMMING",
+    "nameEn": "HTML with CSS Frontend",
+    "nameAr": "HTML مع CSS للواجهات الأمامية",
+    "costAed": null,
+    "audienceEn": null,
+    "audienceAr": null,
+    "levelEn": null,
+    "levelAr": null,
+    "durationEn": null,
+    "durationAr": null,
+    "formatEn": null,
+    "formatAr": null,
+    "listTitleEn": "Course Includes",
+    "listTitleAr": "يتضمن الدورة",
+    "items": [
+      {
+        "en": "Introduction to HTML structure and tags",
+        "ar": "مقدمة في بنية HTML ووسومه"
+      },
+      {
+        "en": "Text, links, images, and lists",
+        "ar": "النصوص والروابط والصور والقوائم"
+      },
+      {
+        "en": "Forms and tables",
+        "ar": "النماذج والجداول"
+      },
+      {
+        "en": "Introduction to CSS and selectors",
+        "ar": "مقدمة في CSS والمحددات"
+      },
+      {
+        "en": "Box model, colors, and typography",
+        "ar": "نموذج الصندوق والألوان والطباعة"
+      },
+      {
+        "en": "Flexbox and responsive layouts",
+        "ar": "Flexbox والتصاميم المتجاوبة"
+      },
+      {
+        "en": "Building and styling a simple webpage",
+        "ar": "بناء وتنسيق صفحة ويب بسيطة"
+      }
+    ],
+    "sortOrder": 3
+  },
+  {
+    "slug": "ai-frontend",
+    "track": "AI",
+    "nameEn": "Frontend Development with AI Tools",
+    "nameAr": "تطوير الواجهات الأمامية بأدوات الذكاء الاصطناعي",
+    "costAed": 1200,
+    "audienceEn": null,
+    "audienceAr": null,
+    "levelEn": null,
+    "levelAr": null,
+    "durationEn": null,
+    "durationAr": null,
+    "formatEn": null,
+    "formatAr": null,
+    "listTitleEn": "Course Includes",
+    "listTitleAr": "يتضمن الدورة",
+    "items": [
+      {
+        "en": "Introduction to AI-assisted frontend development",
+        "ar": "مقدمة في تطوير الواجهات الأمامية بمساعدة الذكاء الاصطناعي"
+      },
+      {
+        "en": "Writing effective prompts for UI generation",
+        "ar": "كتابة أوامر فعّالة لتوليد الواجهات"
+      },
+      {
+        "en": "Building pages with Lovable / V0 / Emergent",
+        "ar": "بناء الصفحات باستخدام Lovable / V0 / Emergent"
+      },
+      {
+        "en": "Connecting a frontend to Supabase (database and auth)",
+        "ar": "ربط الواجهة الأمامية بـ Supabase (قاعدة البيانات والمصادقة)"
+      },
+      {
+        "en": "Using Claude to debug and improve generated code",
+        "ar": "استخدام Claude لتصحيح وتحسين الشيفرة المُولّدة"
+      },
+      {
+        "en": "Customizing AI-generated designs",
+        "ar": "تخصيص التصاميم المُولّدة بالذكاء الاصطناعي"
+      },
+      {
+        "en": "Deploying an AI-built project",
+        "ar": "نشر مشروع مبني بالذكاء الاصطناعي"
+      }
+    ],
+    "sortOrder": 4
+  },
+  {
+    "slug": "github",
+    "track": "PROGRAMMING",
+    "nameEn": "GitHub Fundamentals for Beginners",
+    "nameAr": "أساسيات GitHub للمبتدئين",
+    "costAed": 1200,
+    "audienceEn": null,
+    "audienceAr": null,
+    "levelEn": null,
+    "levelAr": null,
+    "durationEn": null,
+    "durationAr": null,
+    "formatEn": null,
+    "formatAr": null,
+    "listTitleEn": "Course Includes",
+    "listTitleAr": "يتضمن الدورة",
+    "items": [
+      {
+        "en": "What is Git and why version control matters",
+        "ar": "ما هو Git ولماذا يهم التحكم بالإصدارات"
+      },
+      {
+        "en": "Creating a GitHub account and repository",
+        "ar": "إنشاء حساب ومستودع على GitHub"
+      },
+      {
+        "en": "Basic commands (clone, add, commit, push, pull)",
+        "ar": "الأوامر الأساسية (clone وadd وcommit وpush وpull)"
+      },
+      {
+        "en": "Branching and merging basics",
+        "ar": "أساسيات التفريع والدمج"
+      },
+      {
+        "en": "Working with pull requests",
+        "ar": "العمل مع طلبات السحب (Pull Requests)"
+      },
+      {
+        "en": "Collaborating with a team on GitHub",
+        "ar": "التعاون مع فريق على GitHub"
+      },
+      {
+        "en": "Building a personal GitHub profile",
+        "ar": "بناء ملف شخصي على GitHub"
+      }
+    ],
+    "sortOrder": 5
+  },
+  {
+    "slug": "cyber-kids",
+    "track": "CYBER",
+    "nameEn": "Cybersecurity for Absolute Beginner School Students",
+    "nameAr": "الأمن السيبراني لطلاب المدارس المبتدئين تماماً",
+    "costAed": 700,
+    "audienceEn": null,
+    "audienceAr": null,
+    "levelEn": null,
+    "levelAr": null,
+    "durationEn": null,
+    "durationAr": null,
+    "formatEn": null,
+    "formatAr": null,
+    "listTitleEn": "Course Includes",
+    "listTitleAr": "يتضمن الدورة",
+    "items": [
+      {
+        "en": "What is cybersecurity and why it matters",
+        "ar": "ما هو الأمن السيبراني ولماذا يهم"
+      },
+      {
+        "en": "Understanding passwords and account safety",
+        "ar": "فهم كلمات المرور وأمان الحسابات"
+      },
+      {
+        "en": "Recognizing phishing and online scams",
+        "ar": "التعرف على التصيّد الاحتيالي والاحتيال الإلكتروني"
+      },
+      {
+        "en": "Safe browsing and social media habits",
+        "ar": "تصفح آمن وعادات آمنة على وسائل التواصل"
+      },
+      {
+        "en": "Basics of malware and viruses",
+        "ar": "أساسيات البرمجيات الخبيثة والفيروسات"
+      },
+      {
+        "en": "Introduction to online privacy",
+        "ar": "مقدمة في الخصوصية الرقمية"
+      },
+      {
+        "en": "Simple safety habits and digital citizenship",
+        "ar": "عادات أمان بسيطة والمواطنة الرقمية"
+      }
+    ],
+    "sortOrder": 6
+  },
+  {
+    "slug": "portfolio",
+    "track": "PROGRAMMING",
+    "nameEn": "Create a Portfolio",
+    "nameAr": "إنشاء ملف أعمال (بورتفوليو)",
+    "costAed": 1200,
+    "audienceEn": null,
+    "audienceAr": null,
+    "levelEn": null,
+    "levelAr": null,
+    "durationEn": null,
+    "durationAr": null,
+    "formatEn": null,
+    "formatAr": null,
+    "listTitleEn": "Course Includes",
+    "listTitleAr": "يتضمن الدورة",
+    "items": [
+      {
+        "en": "Why a portfolio matters for careers",
+        "ar": "أهمية ملف الأعمال للمسار المهني"
+      },
+      {
+        "en": "Choosing a platform (GitHub Pages, personal website, etc.)",
+        "ar": "اختيار المنصة (GitHub Pages أو موقع شخصي وغيرها)"
+      },
+      {
+        "en": "Structuring your portfolio (About, Projects, Skills, Contact)",
+        "ar": "تنظيم ملف الأعمال (نبذة، مشاريع، مهارات، تواصل)"
+      },
+      {
+        "en": "Showcasing projects effectively",
+        "ar": "عرض المشاريع بفعالية"
+      },
+      {
+        "en": "Writing clear project descriptions",
+        "ar": "كتابة أوصاف واضحة للمشاريع"
+      },
+      {
+        "en": "Adding a resume and social/professional links",
+        "ar": "إضافة السيرة الذاتية وروابط التواصل المهنية"
+      },
+      {
+        "en": "Publishing and sharing your portfolio",
+        "ar": "نشر ملف الأعمال ومشاركته"
+      }
+    ],
+    "sortOrder": 7
+  },
+  {
+    "slug": "ctf",
+    "track": "CYBER",
+    "nameEn": "Getting Ready for CTFs, Hackathons & Competitions",
+    "nameAr": "الاستعداد لمسابقات CTF والهاكاثونات",
+    "costAed": 3000,
+    "audienceEn": null,
+    "audienceAr": null,
+    "levelEn": null,
+    "levelAr": null,
+    "durationEn": null,
+    "durationAr": null,
+    "formatEn": null,
+    "formatAr": null,
+    "listTitleEn": "Course Includes",
+    "listTitleAr": "يتضمن الدورة",
+    "items": [
+      {
+        "en": "What are CTFs and hackathons, and how they work",
+        "ar": "ما هي مسابقات CTF والهاكاثونات وكيف تعمل"
+      },
+      {
+        "en": "Types of CTF challenges (web, crypto, forensics, reversing)",
+        "ar": "أنواع تحديات CTF (الويب، التشفير، التحليل الجنائي، الهندسة العكسية)"
+      },
+      {
+        "en": "Basic tools every competitor should know",
+        "ar": "الأدوات الأساسية التي يجب أن يعرفها كل مشارك"
+      },
+      {
+        "en": "Building a problem-solving mindset",
+        "ar": "بناء عقلية حل المشكلات"
+      },
+      {
+        "en": "Practicing with beginner-friendly CTF platforms",
+        "ar": "التدرب على منصات CTF المناسبة للمبتدئين"
+      },
+      {
+        "en": "Teamwork and time management in competitions",
+        "ar": "العمل الجماعي وإدارة الوقت في المسابقات"
+      },
+      {
+        "en": "Tips for your first hackathon submission",
+        "ar": "نصائح لأول مشاركة في هاكاثون"
+      }
+    ],
+    "sortOrder": 8
+  }
+]

@@ -1,0 +1,87 @@
+// Ibtekar Training & Development Center — data model
+// Dev default is SQLite (file-based, zero setup). For production, point
+// DATABASE_URL at Postgres (e.g. Supabase/Neon/RDS) — the schema is
+// Postgres-compatible as-is; just change the datasource provider below.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum StaffRole {
+  ADMIN
+  STAFF
+}
+
+model Staff {
+  id           String   @id @default(cuid())
+  name         String
+  email        String   @unique
+  passwordHash String
+  role         StaffRole @default(STAFF)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+enum TrackId {
+  AI
+  PROGRAMMING
+  CYBER
+}
+
+model Course {
+  id          String   @id @default(cuid())
+  slug        String   @unique
+  track       TrackId
+  nameEn      String
+  nameAr      String
+  costAed     Int?     // null = "contact for pricing"
+  audienceEn  String?
+  audienceAr  String?
+  levelEn     String?
+  levelAr     String?
+  durationEn  String?
+  durationAr  String?
+  formatEn    String?
+  formatAr    String?
+  listTitleEn String   @default("Course Includes")
+  listTitleAr String   @default("يتضمن الدورة")
+  // Bullet list stored as JSON string: [{ "en": "...", "ar": "..." }, ...]
+  items       String
+  published   Boolean  @default(true)
+  sortOrder   Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  registrations Registration[]
+}
+
+enum RegistrationStatus {
+  NEW
+  CONTACTED
+  ENROLLED
+  DECLINED
+}
+
+enum PreferredLanguage {
+  ARABIC
+  ENGLISH
+}
+
+model Registration {
+  id          String              @id @default(cuid())
+  fullName    String
+  phone       String
+  email       String
+  courseId    String?
+  course      Course?             @relation(fields: [courseId], references: [id])
+  prefLang    PreferredLanguage   @default(ARABIC)
+  notes       String?
+  status      RegistrationStatus  @default(NEW)
+  createdAt   DateTime            @default(now())
+  updatedAt   DateTime            @updatedAt
+}
